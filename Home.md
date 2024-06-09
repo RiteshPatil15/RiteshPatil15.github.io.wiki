@@ -1,6 +1,6 @@
 # Welcome to Ritesh Patil's 3D Character Artist Portfolio
 
-Welcome to the official wiki for Ritesh Patil's 3D Character Artist Portfolio. Here, you'll find detailed information about my projects, tools, and techniques I use in my work. This wiki serves as a comprehensive guide to understanding the intricacies of my art and the processes involved in creating immersive 3D characters.
+Welcome to the official wiki for Ritesh Patil's 3D Character Artist Portfolio. Here, you'll find detailed information about my projects, tools, and techniques I use in my work. This wiki guide to understanding the intricacies of my art and the processes involved in creating immersive 3D characters.
 
 ---
 
@@ -25,7 +25,7 @@ Welcome to the official wiki for Ritesh Patil's 3D Character Artist Portfolio. H
 
 ## Introduction
 
-Welcome to my portfolio, where creativity meets craftsmanship in the realm of game art and design. As a second-year student specializing in 3D character conceptualization and modeling, I am thrilled to present a glimpse into my world of imagination and technical proficiency. As a passionate 3D artist with a keen eye for detail and a dedication to crafting immersive characters, I present to you a collection of my finest works. While my professional experience is limited, my commitment to excellence and creativity shines through in each project I undertake.
+Welcome to my portfolio, where creativity meets craftsmanship in the city of game art and design. As a specializing in 3D character conceptualization and modeling, I am thrilled to present a glimpse into my world of imagination and technical proficiency. As a passionate 3D artist with a keen eye for detail and a dedication to crafting immersive characters, I present to you a collection of my finest works. While my professional experience is limited, my commitment to excellence and creativity shines through in each project I undertake.
 
 ---
 
